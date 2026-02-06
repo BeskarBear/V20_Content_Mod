@@ -1,0 +1,183 @@
+Name:
+Player:
+Chronicle:
+
+Nature:
+Demeanor:
+Concept:
+
+Attributes
+
+Physical
+
+Strength ___________●
+OOOOO
+Dexterity __________●
+OOOOO
+Stamina ___________●
+OOOOO
+
+Social
+
+Charisma__________ ●
+OOOOO
+Manipulation_______●
+OOOOO
+Appearance_________●
+OOOOO
+
+Abilities
+
+Talents
+
+Alertness__________ OOOOO
+Athletics___________ OOOOO
+Awareness__________ OOOOO
+Brawl_____________ OOOOO
+Empathy___________ OOOOO
+Expression_________ OOOOO
+Intimidation________ OOOOO
+Leadership_________ OOOOO
+Streetwise__________ OOOOO
+Subterfuge_________ OOOOO
+
+_________________OOOOO
+
+Skills
+
+Animal Ken________ OOOOO
+Crafts_____________OOOOO
+Drive_____________ OOOOO
+Etiquette__________ OOOOO
+Firearms___________ OOOOO
+Larceny___________ OOOOO
+Melee_____________OOOOO
+Performance________ OOOOO
+Stealth____________ OOOOO
+Survival___________ OOOOO
+
+_________________OOOOO
+
+Advantages
+
+Disciplines
+Curret Max Level
+
+Clan/Family:
+Age:
+Domitor:
+
+Backgrounds
+
+¨¨¨¨¨
+
+_________________OOOOO
+_________________OOOOO
+_________________OOOOO
+_________________OOOOO
+_________________OOOOO
+Merits & Flaws
+
+_______________________
+_______________________
+_______________________
+_______________________
+_______________________
+_______________________
+_______________________
+_______________________
+_______________________
+_______________________
+_______________________
+_______________________
+_______________________
+
+_________________OOOOO
+_________________OOOOO
+_________________OOOOO
+_________________OOOOO
+_________________OOOOO
+_________________OOOOO
+Humanity/Path
+
+__________________
+
+OOOOOOOOOO
+
+Bearing:___________(
+
+)
+
+Willpower
+
+OOOOOOOOOO
+¨¨¨¨¨¨¨¨¨¨
+
+Blood Pool
+
+¨¨¨¨¨¨¨¨¨¨
+¨¨¨¨¨¨¨¨¨¨
+
+Mental
+
+Perception_________●
+OOOOO
+Intelligence_________●
+OOOOO
+Wits______________●
+OOOOO
+
+Knowledges
+
+Academics_________ OOOOO
+Computer__________ OOOOO
+Finance___________ OOOOO
+Investigation________ OOOOO
+Law______________ OOOOO
+Medicine__________ OOOOO
+Occult____________ OOOOO
+Politics____________ OOOOO
+Science____________ OOOOO
+Technology_________ OOOOO
+
+_________________OOOOO
+Virtues
+
+Conscience/Conviction__●
+OOOOO
+Self-Control/Instinct___●
+OOOOO
+Courage___________●
+OOOOO
+
+Health
+Bruised
+Hurt
+Injured
+Wounded
+Mauled
+Crippled
+Incapacitated
+
+-1
+-1
+-2
+-2
+-5
+
+Blood Bond
+Experience
+
+Overdosing?
+
+Attributes: 6/4/3 • Abilities:11/7/4 • Disciplines:1 • Backgrounds:5 • Virtues:7 • Freebie Points:15 (7/5/2/1)
+
+¨
+¨
+¨
+¨
+¨
+¨
+¨
+
+

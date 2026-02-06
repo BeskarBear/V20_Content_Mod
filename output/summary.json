@@ -1,0 +1,21 @@
+{
+  "powers": 0,
+  "macros": 0,
+  "armor": 0,
+  "melee": 0,
+  "melee_macros": 0,
+  "ranged": 0,
+  "ranged_macros": 0,
+  "features": 0,
+  "backgrounds": 0,
+  "bloodlines": 0,
+  "rituals": 183,
+  "ritual_macros": 183,
+  "secondary_abilities": 0,
+  "source_pdfs": [
+    "Anarchs_Unbound_(Download_Final).pdf",
+    "Ghouls_and_Revnants_(Final_Download).pdf",
+    "Rites_of_Blood_(Final_Download).pdf",
+    "V20CompanionPDF.pdf"
+  ]
+}

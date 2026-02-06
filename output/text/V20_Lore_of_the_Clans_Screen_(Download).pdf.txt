@@ -1,0 +1,1177 @@
+Aura Colors
+Condition
+Afraid
+Aggressive
+Angry
+Bitter
+Calm
+Compassionate
+Conservative
+Depressed
+Desirous or Lustful
+Distrustful
+Envious
+Excited
+Generous
+Happy
+Hateful
+Idealistic
+Innocent
+Lovestruck
+Obsessed
+Sad
+Spiritual
+Suspicious
+Anxious
+Confused
+Diablerist
+Daydreaming
+Frenzied
+Psychotic
+Vampire
+Ghoul
+Magic Use
+Werebeast
+Ghost
+Faerie
+
+Aura Colors
+Orange
+Purple
+Red
+Brown
+Light Blue
+Pink
+Lavender
+Gray
+Deep Red
+Light Green
+Dark Green
+Violet
+Rose
+Vermilion
+Black
+Yellow
+White
+Blue
+Green
+Silver
+Gold
+Dark Blue
+Auras appear scrambled
+like static or white noise
+Mottled, shifting colors
+Black veins in aura
+Sharp flickering colors
+Rapidly rippling colors
+Hypnotic, swirling colors
+Aura colors are pale
+Pale blotches in the aura
+Myriad sparkles in aura
+Bright, vibrant aura
+Weak, intermittent aura
+Rainbow highlights in aura
+
+Health Levels
+Health Level
+Bruised
+
+Dice Pool
+Penalty
+0
+
+Hurt
+
+-1
+
+Injured
+
+-1
+
+Wounded
+
+-2
+
+Mauled
+
+-2
+
+Crippled
+
+-5
+
+Incapacitated
+
+—
+
+Torpor
+
+—
+
+Final Death
+
+—
+
+Movement Penalty
+Character is only bruised and suffers
+no dice pool penalties due to damage.
+Character is superficially hurt and
+suffers no movement hindrance.
+Character suffers minor injuries and
+movement is mildly inhibited (halve
+maximum running speed).
+Character suffers significant damage and
+may not run (though he may still walk).
+At this level, a character may only move
+or attack; he always loses dice when
+moving and attacking in the same turn.
+Character is badly injured and may
+only hobble about (three yards or
+meters/turn).
+Character is catastrophically injured
+and may only crawl (one yard or
+meter/turn).
+Character is incapable of movement
+and is likely unconscious. Incapacitated vampires with no blood in their
+bodies enter torpor.
+Character enters a deathlike trance.
+He may do nothing, not even spend
+blood, until a certain period of time
+has passed.
+Character dies again, this time forever.
+
+Combat Summary Chart
+Stage One: Initiative
+• Roll initiative (or add 6 to the initiative rating). Everyone declares their
+actions. The character with the highest initiative performs her action
+first. Actions can be delayed to any time later in the order of initiative.
+• Declare any multiple actions, reducing dice pools accordingly. Declare Discipline activation and Willpower expenditure.
+
+Stage Two: Attack
+• For unarmed close-combat attacks, roll Dexterity + Brawl.
+• For armed close-combat attacks, roll Dexterity + Melee.
+• For ranged combat, roll Dexterity + Firearms (guns) or Dexterity +
+Athletics (thrown weapons).
+• A character can abort to a defensive action (block, dodge, parry)
+at any time before her action is performed, as long as you make a
+successful Willpower roll (or a Willpower point is spent).
+
+Stage Three: Resolution
+• Determine total damage effect (weapon type or maneuver), adding
+any extra dice gained from successes on the attack roll.
+• Targets may attempt to soak damage, if possible.
+
+Generation Traits
+Generation
+Third
+Fourth
+Fifth
+Sixth
+Seventh
+Eighth
+Ninth
+Tenth
+Eleventh
+Twelfth
+Thirteenth +
+
+Max. Trait
+Rating
+10
+9
+8
+7
+6
+5
+5
+5
+5
+5
+5
+
+Blood Pool
+Max
+???
+50
+40
+30
+20
+15
+14
+13
+12
+11
+10
+
+Frenzy Difficulties
+Blood Points
+/Turn
+???
+10
+8
+6
+4
+3
+2
+1
+1
+1
+1
+
+Max Trait Rating: This indicates the highest permanent Trait
+rating (excluding Humanity/Path ratings and Willpower ratings)
+a vampire of the given Generation can have. This is especially
+important with regard to Disciplines and Attributes.
+Blood Pool Max: The maximum number of blood points a vampire
+may keep in her system. Remember that elder vampires concentrate their
+blood — while the volume of blood in their bodies is no greater than any
+other vampire’s, each pint of blood is worth more than one point.
+Blood Points/Turn: This indicates how many blood points a
+vampire can spend in a single turn.
+
+Difficulties
+Three
+
+Trivial (scanning a small crowd for a familiar
+face)
+Easy (following a trail of blood)
+Straightforward (seducing someone who’s already “in the mood”)
+Standard (firing a gun)
+Challenging (locating where those agonized
+whispers are coming from)
+Difficult (convincing a cop that this isn’t your
+cocaine)
+Extremely difficult (walking a tightrope)
+
+Four
+Five
+Six
+Seven
+Eight
+Nine
+
+Degrees of Success
+One Success
+Two Successes
+Three
+Four
+Five or More
+
+Marginal (getting a broken refrigerator to keep running until the repairman
+arrives)
+Moderate (making a handicraft that’s
+ugly but useful)
+Complete (fixing something so that it’s
+good as new)
+Exceptional (increasing your car’s efficiency in the process of repairing it)
+Phenomenal (creating a masterwork)
+
+Provocation
+Smell of blood (when hungry)
+
+Difficulty
+3 (or higher in extreme
+cases)
+4 (or higher in extreme
+cases)
+4
+4
+4
+6
+6 (or higher in extreme
+cases)
+7
+8
+
+Sight of blood (when hungry)
+Being harassed
+Life-threatening situation
+Malicious taunts
+Physical provocation
+Taste of blood (when hungry)
+Loved one in danger
+Outright public humiliation
+
+Rötschreck Difficulties
+Provocation
+Lighting a cigarette
+Sight of a torch
+
+Difficulty
+3
+5
+
+Bonfire
+Obscured sunlight
+Being burned
+Direct sunlight
+Trapped in burning building
+
+6
+7
+7
+8
+9
+
+Soaking Sunlight
+Soak
+Difficulty
+3
+5
+7
+9
+10
+
+Intensity of Light
+Faint light coming through a closed curtain;
+heavy cloud cover; twilight
+Fully protected by heavyclothes, sunglasses,
+gloves, and a wide-brimmed hat
+Indirect light coming through a window or light
+curtains
+Outside on a cloudy day; hit by one ray of direct
+light; catching the sun’s reflection in a mirror
+Direct rays from an unobscured sun
+
+Health Levels/Turn Exposure
+One
+Small part of body exposed — a
+hand or part of the face
+Two
+Large part of body exposed — a leg,
+an arm, or the whole head
+Three
+Fifty percent or more of the body
+exposed — wearing thin clothing
+
+Hierarchy of Sin:
+Humanity
+
+Close Combat Maneuvers Table
+Maneuver
+Bite
+Block
+Claw
+Clinch
+Disarm
+Dodge
+Hold
+Kick
+Parry
+Strike
+Sweep
+Tackle
+Weapon Strike
+
+Traits
+Dex + Brawl
+Dex + Brawl
+Dex + Brawl
+Str + Brawl
+Dex + Melee
+Dex + Athletics
+Str + Brawl
+Dex + Brawl
+Dex + Melee
+Dex + Brawl
+Dex + Brawl/
+Melee
+Str + Brawl
+Dex + Melee
+
+Accuracy
++1
+Special
+Normal
+Normal
+Normal
+Special
+Normal
+Normal
+Special
+Normal
+Normal
+
+Difficulty
+Normal
+Normal
+Normal
+Normal
++1
+Normal
+Normal
++1
+Normal
+Normal
++1
+
+Damage
+Str +1 (A)
+None (R)
+Str +1 (A)
+Str (C)
+Special
+None (R)
+None (C)
+Str +1
+None (R)
+Str
+Str (K)
+
+Normal
+Normal
+
++1
+Normal
+
+Str +1 (K)
+Weapon
+
+Multiple Shots
+Strafing
+3-Round Burst
+Two Weapons
+
+6
+
+Moral Guideline
+Selfish thoughts
+Minor selfish acts
+Injury to another (accidental or
+otherwise)
+Theft
+Accidental violation (drinking a
+vessel dry out of starvation)
+Intentional property damage
+Impassioned violation (manslaughter, killing a vessel in frenzy)
+Planned violation (outright murder,
+savored exsanguination)
+Casual violation (thoughtless killing, feeding past satiation)
+Utter perversion or heinous acts
+
+5
+4
+3
+2
+
+Bearing
+
+Ranged Combat Maneuvers Table
+Traits
+Dex +
+Firearms
+Dex +
+Firearms
+Dex +
+Firearms
+Dex +
+Firearms
+Dex +
+Firearms
+
+7
+
+1
+
+(A): The maneuver inflicts aggravated damage.
+(C): The maneuver carries over on successive turns.
+(K): The maneuver causes knockdown.
+(R): The maneuver reduces an opponent’s attack successes.
+
+Maneuver
+Automatic Fire
+
+Humanity
+10
+9
+8
+
+Accuracy Difficulty
++10
++2
+
+Damage
+Special
+
+Special
+
+Normal
+
+Weapon
+
++10
+
++2
+
+Special
+
++2
+
++1
+
+Weapon
+
+Normal
+
++1/off-hand
+
+Weapon
+
+Fire and Burns
+Soak Difficulty
+3
+5
+7
+8
+9
+10
+
+Heat of Fire
+Heat of a candle (first-degree burns)
+Heat of a torch (second-degree burns)
+Heat of a Bunsen burner (third-degree burns)
+Heat of an electrical fire
+Heat of a chemical fire
+Molten metal
+
+Health Levels/Turn
+One
+Two
+Three
+
+Size of Fire
+Torch; a part of the body is exposed to flame
+Bonfire; half of the body is exposed to flame
+Raging inferno; entire body is engulfed in flame
+
+A vampire’s morality has a direct impact on her
+bearing — a feeling the Kindred unconsciously projects. The greater the vampire’s Humanity or Path rating, the stronger this tendency is. For example, vampires on Humanity have a bearing of normalcy; the
+humane connection that such vampires hold keeps
+them from seeming strange and terrifying to mortals.
+Generally, a vampire’s bearing has little or no direct
+effect on her nightly activities — it’s only a vague impression. Very high or low morality ratings impose a bonus
+or penalty to specific rolls associated with the character’s
+bearing — for Humanity, the bearing modifier affects
+Social rolls for appearing normal and winning sympathy. These modifiers can affect rolls used for Disciplines,
+where relevant. Paths of Enlightenment have their own
+bearings, which are listed with each Path description.
+Humanity/
+Path Rating
+10
+9-8
+7-4
+3-2
+1
+
+Bearing Modifier
+-2 difficulty
+-1 difficulty
+no modifier
++1 difficulty
++2 difficulty
+
+© 2016 White Wolf Publishing AB All
+rights reserved. Reproduction without
+the written permission of the publisher is
+expressly forbidden, except for the purposes of reviews, and one printed copy
+may be reproduced for personal use
+only. Vampire the Masquerade and Storyteller system are registered trademarks
+of White Wolf Publishing AB all rights reserved.
+Check out White Wolf online at http://www.white-wolf.com
+Check out Onyx Path online at http://www.theonyxpath.com
+
+Aura Colors
+Condition
+Afraid
+Aggressive
+Angry
+Bitter
+Calm
+Compassionate
+Conservative
+Depressed
+Desirous or Lustful
+Distrustful
+Envious
+Excited
+Generous
+Happy
+Hateful
+Idealistic
+Innocent
+Lovestruck
+Obsessed
+Sad
+Spiritual
+Suspicious
+Anxious
+Confused
+Diablerist
+Daydreaming
+Frenzied
+Psychotic
+Vampire
+Ghoul
+Magic Use
+Werebeast
+Ghost
+Faerie
+
+Aura Colors
+Orange
+Purple
+Red
+Brown
+Light Blue
+Pink
+Lavender
+Gray
+Deep Red
+Light Green
+Dark Green
+Violet
+Rose
+Vermilion
+Black
+Yellow
+White
+Blue
+Green
+Silver
+Gold
+Dark Blue
+Auras appear scrambled
+like static or white noise
+Mottled, shifting colors
+Black veins in aura
+Sharp flickering colors
+Rapidly rippling colors
+Hypnotic, swirling colors
+Aura colors are pale
+Pale blotches in the aura
+Myriad sparkles in aura
+Bright, vibrant aura
+Weak, intermittent aura
+Rainbow highlights in aura
+
+Generation Traits
+
+Health Levels
+Health Level
+Bruised
+
+Dice Pool
+Penalty
+0
+
+Hurt
+
+-1
+
+Injured
+
+-1
+
+Wounded
+
+-2
+
+Mauled
+
+-2
+
+Crippled
+
+-5
+
+Incapacitated
+
+—
+
+Torpor
+
+Final Death
+
+—
+
+—
+
+Movement Penalty
+Character is only bruised and suffers
+no dice pool penalties due to damage.
+Character is superficially hurt and
+suffers no movement hindrance.
+Character suffers minor injuries and
+movement is mildly inhibited (halve
+maximum running speed).
+Character suffers significant damage and
+may not run (though he may still walk).
+At this level, a character may only move
+or attack; he always loses dice when
+moving and attacking in the same turn.
+Character is badly injured and may
+only hobble about (three yards or
+meters/turn).
+Character is catastrophically injured
+and may only crawl (one yard or
+meter/turn).
+Character is incapable of movement
+and is likely unconscious. Incapacitated vampires with no blood in their
+bodies enter torpor.
+Character enters a deathlike trance.
+He may do nothing, not even spend
+blood, until a certain period of time
+has passed.
+Character dies again, this time forever.
+
+Combat Summary Chart
+Stage One: Initiative
+• Roll initiative (or add 6 to the initiative rating). Everyone declares their
+actions. The character with the highest initiative performs her action
+first. Actions can be delayed to any time later in the order of initiative.
+• Declare any multiple actions, reducing dice pools accordingly. Declare Discipline activation and Willpower expenditure.
+
+Stage Two: Attack
+• For unarmed close-combat attacks, roll Dexterity + Brawl.
+
+Generation
+Third
+Fourth
+Fifth
+Sixth
+Seventh
+Eighth
+Ninth
+Tenth
+Eleventh
+Twelfth
+Thirteenth +
+
+Blood Pool
+Max
+???
+50
+40
+30
+20
+15
+14
+13
+12
+11
+10
+
+Blood Points
+/Turn
+???
+10
+8
+6
+4
+3
+2
+1
+1
+1
+1
+
+Max Trait Rating: This indicates the highest permanent Trait
+rating (excluding Humanity/Path ratings and Willpower ratings)
+a vampire of the given Generation can have. This is especially
+important with regard to Disciplines and Attributes.
+Blood Pool Max: The maximum number of blood points a vampire
+may keep in her system. Remember that elder vampires concentrate their
+blood — while the volume of blood in their bodies is no greater than any
+other vampire’s, each pint of blood is worth more than one point.
+Blood Points/Turn: This indicates how many blood points a
+vampire can spend in a single turn.
+
+Difficulties
+Three
+
+Trivial (scanning a small crowd for a familiar
+face)
+Easy (following a trail of blood)
+Straightforward (seducing someone who’s already “in the mood”)
+Standard (firing a gun)
+Challenging (locating where those agonized
+whispers are coming from)
+Difficult (convincing a cop that this isn’t your
+cocaine)
+Extremely difficult (walking a tightrope)
+
+Four
+Five
+Six
+Seven
+Eight
+Nine
+
+• For armed close-combat attacks, roll Dexterity + Melee.
+
+Degrees of Success
+
+• For ranged combat, roll Dexterity + Firearms (guns) or Dexterity +
+Athletics (thrown weapons).
+
+One Success
+
+• A character can abort to a defensive action (block, dodge, parry)
+at any time before her action is performed, as long as you make a
+successful Willpower roll (or a Willpower point is spent).
+
+Two Successes
+
+Stage Three: Resolution
+
+Max. Trait
+Rating
+10
+9
+8
+7
+6
+5
+5
+5
+5
+5
+5
+
+Frenzy Difficulties
+
+Three
+
+• Determine total damage effect (weapon type or maneuver), adding
+any extra dice gained from successes on the attack roll.
+
+Four
+
+• Targets may attempt to soak damage, if possible.
+
+Five or More
+
+Marginal (getting a broken refrigerator to keep running until the repairman
+arrives)
+Moderate (making a handicraft that’s
+ugly but useful)
+Complete (fixing something so that it’s
+good as new)
+Exceptional (increasing your car’s efficiency in the process of repairing it)
+Phenomenal (creating a masterwork)
+
+Provocation
+Smell of blood (when hungry)
+
+Difficulty
+3 (or higher in extreme
+cases)
+4 (or higher in extreme
+cases)
+4
+4
+4
+6
+6 (or higher in extreme
+cases)
+7
+8
+
+Sight of blood (when hungry)
+Being harassed
+Life-threatening situation
+Malicious taunts
+Physical provocation
+Taste of blood (when hungry)
+Loved one in danger
+Outright public humiliation
+
+Rötschreck Difficulties
+Provocation
+Lighting a cigarette
+Sight of a torch
+
+Difficulty
+3
+5
+
+Bonfire
+Obscured sunlight
+Being burned
+Direct sunlight
+Trapped in burning building
+
+6
+7
+7
+8
+9
+
+Soaking Sunlight
+Soak
+Difficulty
+3
+5
+7
+9
+10
+
+Intensity of Light
+Faint light coming through a closed curtain;
+heavy cloud cover; twilight
+Fully protected by heavyclothes, sunglasses,
+gloves, and a wide-brimmed hat
+Indirect light coming through a window or light
+curtains
+Outside on a cloudy day; hit by one ray of direct
+light; catching the sun’s reflection in a mirror
+Direct rays from an unobscured sun
+
+Health Levels/Turn Exposure
+One
+Small part of body exposed — a
+hand or part of the face
+Two
+Large part of body exposed — a leg,
+an arm, or the whole head
+Three
+Fifty percent or more of the body
+exposed — wearing thin clothing
+
+Hierarchy of Sin:
+Humanity
+
+Close Combat Maneuvers Table
+Maneuver
+Bite
+Block
+Claw
+Clinch
+Disarm
+Dodge
+Hold
+Kick
+Parry
+Strike
+Sweep
+Tackle
+Weapon Strike
+
+Traits
+Dex + Brawl
+Dex + Brawl
+Dex + Brawl
+Str + Brawl
+Dex + Melee
+Dex + Athletics
+Str + Brawl
+Dex + Brawl
+Dex + Melee
+Dex + Brawl
+Dex + Brawl/
+Melee
+Str + Brawl
+Dex + Melee
+
+Accuracy
++1
+Special
+Normal
+Normal
+Normal
+Special
+Normal
+Normal
+Special
+Normal
+Normal
+
+Difficulty
+Normal
+Normal
+Normal
+Normal
++1
+Normal
+Normal
++1
+Normal
+Normal
++1
+
+Damage
+Str +1 (A)
+None (R)
+Str +1 (A)
+Str (C)
+Special
+None (R)
+None (C)
+Str +1
+None (R)
+Str
+Str (K)
+
+Normal
+Normal
+
++1
+Normal
+
+Str +1 (K)
+Weapon
+
+Multiple Shots
+Strafing
+3-Round Burst
+Two Weapons
+
+6
+
+Moral Guideline
+Selfish thoughts
+Minor selfish acts
+Injury to another (accidental or
+otherwise)
+Theft
+Accidental violation (drinking a
+vessel dry out of starvation)
+Intentional property damage
+Impassioned violation (manslaughter, killing a vessel in frenzy)
+Planned violation (outright murder,
+savored exsanguination)
+Casual violation (thoughtless killing, feeding past satiation)
+Utter perversion or heinous acts
+
+5
+4
+3
+2
+
+Bearing
+
+Ranged Combat Maneuvers Table
+Traits
+Dex +
+Firearms
+Dex +
+Firearms
+Dex +
+Firearms
+Dex +
+Firearms
+Dex +
+Firearms
+
+7
+
+1
+
+(A): The maneuver inflicts aggravated damage.
+(C): The maneuver carries over on successive turns.
+(K): The maneuver causes knockdown.
+(R): The maneuver reduces an opponent’s attack successes.
+
+Maneuver
+Automatic Fire
+
+Humanity
+10
+9
+8
+
+Accuracy Difficulty
++10
++2
+
+Damage
+Special
+
+Special
+
+Normal
+
+Weapon
+
++10
+
++2
+
+Special
+
++2
+
++1
+
+Weapon
+
+Normal
+
++1/off-hand
+
+Weapon
+
+Fire and Burns
+Soak Difficulty
+3
+5
+7
+8
+9
+10
+
+Heat of Fire
+Heat of a candle (first-degree burns)
+Heat of a torch (second-degree burns)
+Heat of a Bunsen burner (third-degree burns)
+Heat of an electrical fire
+Heat of a chemical fire
+Molten metal
+
+Health Levels/Turn
+One
+Two
+Three
+
+Size of Fire
+Torch; a part of the body is exposed to flame
+Bonfire; half of the body is exposed to flame
+Raging inferno; entire body is engulfed in flame
+
+A vampire’s morality has a direct impact on her
+bearing — a feeling the Kindred unconsciously projects. The greater the vampire’s Humanity or Path rating, the stronger this tendency is. For example, vampires on Humanity have a bearing of normalcy; the
+humane connection that such vampires hold keeps
+them from seeming strange and terrifying to mortals.
+Generally, a vampire’s bearing has little or no direct
+effect on her nightly activities — it’s only a vague impression. Very high or low morality ratings impose a bonus
+or penalty to specific rolls associated with the character’s
+bearing — for Humanity, the bearing modifier affects
+Social rolls for appearing normal and winning sympathy. These modifiers can affect rolls used for Disciplines,
+where relevant. Paths of Enlightenment have their own
+bearings, which are listed with each Path description.
+Humanity/
+Path Rating
+10
+9-8
+7-4
+3-2
+1
+
+Bearing Modifier
+-2 difficulty
+-1 difficulty
+no modifier
++1 difficulty
++2 difficulty
+
+© 2016 White Wolf Publishing AB All
+rights reserved. Reproduction without
+the written permission of the publisher is
+expressly forbidden, except for the purposes of reviews, and one printed copy
+may be reproduced for personal use
+only. Vampire the Masquerade and Storyteller system are registered trademarks
+of White Wolf Publishing AB all rights reserved.
+Check out White Wolf online at http://www.white-wolf.com
+Check out Onyx Path online at http://www.theonyxpath.com
+
+
