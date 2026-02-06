@@ -17,12 +17,19 @@ from __future__ import annotations
 import argparse
 import json
 import re
-import subprocess
 import sys
-import uuid
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional, Tuple
+
+# Add ttrpg-parser-utils to path if not installed via pip.
+_UTILS_DIR = Path(__file__).resolve().parent.parent.parent / "ttrpg-parser-utils"
+if _UTILS_DIR.exists() and str(_UTILS_DIR) not in sys.path:
+    sys.path.insert(0, str(_UTILS_DIR))
+
+from ttrpg_parser import foundry_id, write_ndjson  # noqa: E402
+from ttrpg_parser.text import PdfTextCache, is_noise_line as _is_noise_line_base, normalize_lines  # noqa: E402
+from ttrpg_parser.parsing import is_heading, is_probable_name  # noqa: E402
 
 DEFAULT_INPUT_DIR = "/media/seagate-hub/Ardagh/The Ultimate Trove - Books (W-X)/World of Darkness (WoD) [multi]/V20A"
 DEFAULT_CORE_PDF = "WtWf-VtM20th (core book).pdf"
@@ -173,80 +180,24 @@ class ParsedPower:
     duration: Optional[str] = None
 
 
-class PdfTextCache:
-    def __init__(self, out_dir: Path) -> None:
-        self.text_dir = out_dir / "text"
-        self.text_dir.mkdir(parents=True, exist_ok=True)
-
-    def get_text_path(self, pdf_path: Path) -> Path:
-        safe_name = pdf_path.name.replace(" ", "_")
-        return self.text_dir / f"{safe_name}.txt"
-
-    def ensure_text(self, pdf_path: Path) -> Path:
-        text_path = self.get_text_path(pdf_path)
-        if text_path.exists() and text_path.stat().st_size > 0:
-            return text_path
-
-        text_path.parent.mkdir(parents=True, exist_ok=True)
-        cmd = ["pdftotext", str(pdf_path), str(text_path)]
-        subprocess.run(cmd, check=True)
-        return text_path
-
-
-def normalize_lines(text: str) -> List[str]:
-    # Normalize form-feed and line endings.
-    text = text.replace("\f", "\n")
-    raw_lines = [line.rstrip() for line in text.splitlines()]
-
-    # Merge hyphenated line breaks.
-    lines: List[str] = []
-    i = 0
-    while i < len(raw_lines):
-        line = raw_lines[i].strip()
-        if not line:
-            lines.append("")
-            i += 1
-            continue
-        if line.endswith("-") and i + 1 < len(raw_lines):
-            next_line = raw_lines[i + 1].lstrip()
-            merged = line[:-1] + next_line
-            lines.append(merged)
-            i += 2
-            continue
-        lines.append(line)
-        i += 1
-    return lines
-
-
-def is_heading(line: str) -> bool:
-    if not line:
-        return False
-    if len(line) > 80:
-        return False
-    # All caps or Title Case-ish
-    if line.isupper():
-        return True
-    if sum(1 for c in line if c.isalpha()) < 3:
-        return False
-    # Avoid lines that are clearly sentences.
-    if line.endswith(".") or line.endswith(":"):
-        return False
-    # Prefer lines with few punctuation characters.
-    punct = sum(1 for c in line if c in ",.;:!?")
-    return punct <= 1
+# WoD-specific book title patterns for noise filtering.
+WOD_NOISE_PATTERNS = {
+    "VAMPIRE THE MASQUERADE",
+    "VAMPIRE: THE MASQUERADE",
+    "ANARCHS UNBOUND",
+    "RITES OF THE BLOOD",
+    "GHOULS AND REVENANTS",
+    "GHOULS & REVENANTS",
+    "V20 COMPANION",
+    "V20 DARK AGES",
+    "LORE OF THE CLANS",
+    "WORLD OF DARKNESS",
+}
 
 
 def is_noise_line(line: str) -> bool:
-    if not line:
-        return True
-    if line.strip().isdigit():
-        return True
-    upper = line.upper()
-    if "VAMPIRE THE MASQUERADE" in upper:
-        return True
-    if upper.startswith("CHAPTER "):
-        return True
-    return False
+    """WoD-specific noise filter wrapping the shared utility."""
+    return _is_noise_line_base(line, WOD_NOISE_PATTERNS)
 
 
 def extract_dice_pool(text: str) -> Tuple[str, str]:
@@ -267,9 +218,8 @@ def extract_dice_pool(text: str) -> Tuple[str, str]:
 
 
 def is_probable_power_name(name: str) -> bool:
+    """WoD power name validation (extends shared is_probable_name with WoD-specific checks)."""
     if not name:
-        return False
-    if len(name) > 60:
         return False
     if "[" in name or "]" in name:
         return False
@@ -277,14 +227,7 @@ def is_probable_power_name(name: str) -> bool:
         return False
     if ":" in name:
         return False
-    if name.endswith(",") or name.endswith(";") or name.endswith(":"):
-        return False
-    if not name[0].isupper():
-        return False
-    words = [w for w in re.split(r"\s+", name) if w]
-    if len(words) > 7:
-        return False
-    return True
+    return is_probable_name(name, max_words=7, max_length=60)
 
 
 def find_dice_pool_in_text(text: str) -> Tuple[str, str]:
@@ -303,7 +246,16 @@ def find_dice_pool_in_text(text: str) -> Tuple[str, str]:
 
 
 def build_power_item(power: ParsedPower) -> Dict:
-    system = {
+    system = {}
+    system.update(build_item_settings())
+    system.update(build_item_base(power.description, power.source))
+    system.update({
+        # feature template fields
+        "type": power.category,
+        "level": str(power.level) if power.level is not None else "0",
+        "value": power.level if power.level is not None else 0,
+        "max": 10,
+        # power template fields
         "category": power.category,
         "dice1": power.dice1,
         "dice2": power.dice2,
@@ -316,21 +268,16 @@ def build_power_item(power: ParsedPower) -> Dict:
         "spendgnosis": False,
         "spendblood": False,
         "spendglamour": False,
+        # power-specific fields
         "game": power.game,
         "arttype": "",
         "charmtype": "",
-        "description": power.description,
-        "details": power.source,
-        "reference": "",
-        "property": [],
-        "bonuslist": [],
-        "level": power.level if power.level is not None else 0,
         "cost": power.cost or "",
         "duration": power.duration or "",
-    }
+    })
 
     return {
-        "_id": uuid.uuid4().hex,
+        "_id": foundry_id(),
         "name": power.name,
         "type": "Power",
         "img": DEFAULT_IMG_ITEM,
@@ -366,9 +313,10 @@ def build_macro_item(power: ParsedPower) -> Dict:
 }})();"""
 
     return {
-        "_id": uuid.uuid4().hex,
+        "_id": foundry_id(),
         "name": f"{power.name} (Roll)",
         "type": "script",
+        "scope": "global",
         "img": DEFAULT_IMG_MACRO,
         "command": command,
         "flags": {},
@@ -389,7 +337,11 @@ class PowerExtractor:
         require_subsection = False
         current_chapter = ""
         current_chapter_num = 0
-        power_chapter_keywords = {"DISCIPLINES"}
+        power_chapter_keywords = {
+            "DISCIPLINES", "RITUALS", "POWERS", "GIFTS", "RITES",
+            "COMBINATION", "PATHS", "THAUMATURGY", "NECROMANCY",
+            "ANARCH", "BLOOD SORCERY",
+        }
         chapter_order = {
             "ONE": 1,
             "TWO": 2,
@@ -621,14 +573,6 @@ class ExtractorPipeline:
         }
 
 
-def write_ndjson(path: Path, rows: Iterable[Dict]) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("w", encoding="utf-8") as handle:
-        for row in rows:
-            handle.write(json.dumps(row, ensure_ascii=True))
-            handle.write("\n")
-
-
 def build_item_settings() -> Dict:
     return {
         "iscreated": False,
@@ -667,15 +611,17 @@ def build_feature_item(name: str, kind: str, points: int, description: str, sour
     system.update(build_item_settings())
     system.update(build_item_base(description, source))
     system.update({
+        # feature template fields
         "type": kind,
         "level": str(points),
         "value": points,
         "max": 7,
+        # Feature-specific
         "isrollable": False,
     })
 
     return {
-        "_id": uuid.uuid4().hex,
+        "_id": foundry_id(),
         "name": name,
         "type": "Feature",
         "img": DEFAULT_IMG_ITEM,
@@ -710,7 +656,7 @@ def build_armor_item(name: str, rating: int, penalty: int, source: str) -> Dict:
     })
 
     return {
-        "_id": uuid.uuid4().hex,
+        "_id": foundry_id(),
         "name": name,
         "type": "Armor",
         "img": DEFAULT_IMG_ITEM,
@@ -750,7 +696,7 @@ def build_melee_item(name: str, damage_bonus: int, damage_type: str, conceal: st
     })
 
     return {
-        "_id": uuid.uuid4().hex,
+        "_id": foundry_id(),
         "name": name,
         "type": "Melee Weapon",
         "img": DEFAULT_IMG_ITEM,
@@ -786,9 +732,10 @@ def build_melee_macro(item_name: str) -> Dict:
 }})();"""
 
     return {
-        "_id": uuid.uuid4().hex,
+        "_id": foundry_id(),
         "name": f"{item_name} (Attack)",
         "type": "script",
+        "scope": "global",
         "img": DEFAULT_IMG_MACRO,
         "command": command,
         "flags": {},
@@ -844,7 +791,7 @@ def build_ranged_item(
     })
 
     return {
-        "_id": uuid.uuid4().hex,
+        "_id": foundry_id(),
         "name": name,
         "type": "Ranged Weapon",
         "img": DEFAULT_IMG_ITEM,
@@ -880,9 +827,10 @@ def build_ranged_macro(item_name: str) -> Dict:
 }})();"""
 
     return {
-        "_id": uuid.uuid4().hex,
+        "_id": foundry_id(),
         "name": f"{item_name} (Attack)",
         "type": "script",
+        "scope": "global",
         "img": DEFAULT_IMG_MACRO,
         "command": command,
         "flags": {},
@@ -1407,18 +1355,26 @@ def extract_secondary_abilities(lines: List[str]) -> List[Dict]:
             system.update(build_item_settings())
             system.update(build_item_base(description, source))
             system.update({
+                # feature template fields
                 "type": current_category,
+                "level": "0",
+                "value": 0,
+                "max": 5,
+                # trait-specific fields
                 "label": name,
                 "speciality": "",
                 "dice1": "",
                 "dice2": "",
                 "bonus": 0,
                 "difficulty": 6,
+                "ismeleeweapon": False,
+                "israngedeweapon": False,
+                "ispower": False,
                 "isrollable": False,
                 "isfavorited": False,
             })
             traits.append({
-                "_id": uuid.uuid4().hex,
+                "_id": foundry_id(),
                 "name": name,
                 "type": "Trait",
                 "img": DEFAULT_IMG_ITEM,
@@ -1436,9 +1392,23 @@ def extract_secondary_abilities(lines: List[str]) -> List[Dict]:
     return traits
 
 
+LEVEL_SECTION_RE = re.compile(
+    r"Level\s+(One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten)\s+Rituals?",
+    re.IGNORECASE,
+)
+LEVEL_WORD_MAP = {
+    "one": 1, "two": 2, "three": 3, "four": 4, "five": 5,
+    "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10,
+}
+
+
+def _is_ritual_heading(text: str) -> bool:
+    """Check if a line is a plausible ritual name (delegates to shared is_probable_name)."""
+    return is_probable_name(text, max_words=7, max_length=50)
+
+
 def extract_freeform_rituals(lines: List[str], source_name: str) -> List[Dict]:
     items: List[Dict] = []
-    heading_re = re.compile(r"^[A-Z][A-Za-z0-9'’ -]+$")
     ignore = {
         "RITES OF THE BLOOD",
         "Rites of the Blood",
@@ -1457,37 +1427,65 @@ def extract_freeform_rituals(lines: List[str], source_name: str) -> List[Dict]:
         "New Rituals",
     }
 
+    # Track current ritual level from section headers
+    current_level: Optional[int] = None
+
     # collect candidate headings
     candidates = []
     for i, line in enumerate(lines):
         text = line.strip()
         if not text or text in ignore:
+            # Check if this is a level section header before skipping
+            level_match = LEVEL_SECTION_RE.match(text)
+            if level_match:
+                current_level = LEVEL_WORD_MAP.get(level_match.group(1).lower(), None)
             continue
-        if text.isupper() or text.endswith(".") or text.endswith(":"):
+        if not _is_ritual_heading(text):
             continue
-        if len(text) > 60 or not heading_re.match(text):
-            continue
-        candidates.append((i, text))
+        candidates.append((i, text, current_level))
 
     # Map heading -> block with System line
-    for idx, (i, name) in enumerate(candidates):
+    for idx, (i, name, level) in enumerate(candidates):
         end = candidates[idx + 1][0] if idx + 1 < len(candidates) else len(lines)
         block = lines[i + 1 : end]
         if not any("System:" in l for l in block):
             continue
-        description = "\n".join(l.strip() for l in block if l.strip()).strip()
+        # Filter noise from description
+        desc_lines = [l.strip() for l in block if l.strip() and not is_noise_line(l.strip())]
+        description = "\n".join(desc_lines).strip()
         if not description:
             continue
+
+        # Try to extract dice pool from System: text
+        dice1, dice2 = "custom", "custom"
+        for l in desc_lines:
+            if "System:" in l:
+                dice1, dice2 = find_dice_pool_in_text(l)
+                if dice1 != "custom":
+                    break
+        if dice1 == "custom":
+            full_text = " ".join(desc_lines)
+            dice1, dice2 = find_dice_pool_in_text(full_text)
+
+        # Try to extract difficulty
+        difficulty = 6
+        for l in desc_lines:
+            diff_match = DIFF_RE.search(l)
+            if diff_match:
+                difficulty = int(diff_match.group(1))
+                break
+
         power = ParsedPower(
             name=name,
             game="vampire",
             category="wod.types.ritual",
-            dice1="custom",
-            dice2="custom",
-            difficulty=6,
+            dice1=dice1,
+            dice2=dice2,
+            difficulty=difficulty,
             bonus=0,
             description=description,
             source=source_name,
+            level=level,
         )
         items.append(build_power_item(power))
 
